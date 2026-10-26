@@ -12,6 +12,8 @@ Currently the steering committee meets informally at roughly 2-monthly intervals
   + New releases
   + Community presence
   + Zenodo community
+  + Grow steering committee
+  + Plan under RSMF to grow and train community of maintainers
 + Potential pre-release of patchwise training feature as a release candidate (DW)
 + Slack community (DW)
 + Add more records to Zenodo community (DW)
