@@ -1,5 +1,20 @@
 Currently the steering committee meets informally at roughly 2-monthly intervals. This process will be further reviewed and formalised in the coming months.
 
+# 2026-11-02
+## Attendees
++ David Wyld, BAS (DW)
++ Alejandro Coca-Castro, Turing (ACC)
++ Martin Rogers, BAS (MR)
+
+## Agenda:
++ Plan announcement of RSMF funding and funded work (DW)
+  + Mailing list
+  + New releases
+  + Community presence
+  + Zenodo community
++ Potential pre-release of patchwise training feature as a release candidate (DW)
++ Slack community (DW)
++ Add more records to Zenodo community (DW)
 
 # 2026-08-24
 ## Attendees
