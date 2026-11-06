@@ -1,5 +1,10 @@
 Currently the steering committee meets informally at roughly 2-monthly intervals. This process will be further reviewed and formalised in the coming months.
 
+# 2026-12-XX
+
+## Agenda (please add items)
++ EGU27 RSE session submission (DW)
+
 # 2026-11-02
 ## Attendees
 + David Wyld, BAS (DW)
@@ -17,6 +22,45 @@ Currently the steering committee meets informally at roughly 2-monthly intervals
 + Potential pre-release of patchwise training feature as a release candidate (DW)
 + Slack community (DW)
 + Add more records to Zenodo community (DW)
+
+## Review of previous actions
++ Email Tom Andersson re: RSMF (DW) - done.
++ Reply to Emily (MR).
+
+## Minutes
+
+### Upcoming meetings
++ MR attending insync meeting in November - will publicise DeepSensor.
+  + Mailing list to be created beforehand to be advertised.
++ ACC attending GIANT meeting, will report on DeepSensor based work.
+
+### Patchwise alpha release
++ DW suggests releasing as an alpha release or release candidate to make it easier for people to try out the feature.
++ New features like this require good  documentation for users to try out.
++ DW to look into hosting documentation with multiple versions
+
+## Funding/BAS/Turing
++ represent BAS and Turing in funding section
++ represent the team and Tom too
++ DW to rewrite this section (maybe split funding and team sections)
+
+### Slack
++ DW raised concerns about changes to slack client which hide inactive channels, logging into Turing slack workspace infrequently due to 2FA expiry causes deepsensor channel to be hidden. Should we move platform?
++ ACC: decide with the community :+1: 
+
+
+### announcement
++ make a mailing list
+
+
+### Citation
+Reminder to cite the software when using in publications.
+
+### actions
++ [x] Start a JISC mailing list (DW)
++ [ ] get more zenodo community outputs (DW & ACC)
++ [ ] Edit funding/team section of readme (DW)
+
 
 # 2026-08-24
 ## Attendees
