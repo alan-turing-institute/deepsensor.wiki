@@ -59,7 +59,7 @@ Reminder to cite the software when using in publications.
 ### actions
 + [x] Start a JISC mailing list (DW)
 + [ ] get more zenodo community outputs (DW & ACC)
-+ [ ] Edit funding/team section of readme (DW)
++ [ ] Edit funding/team section of readme (DW)-PR open [deepsensor/pull/187](https://github.com/alan-turing-institute/deepsensor/pull/187)
 
 
 # 2026-08-24
